@@ -1,0 +1,1 @@
+Hier werde ich nach und nach Hilfestellungen zur Nutzung der Widgets schreiben. Zum Beispiel wie die Farben, Positionen mit CSS festgelegt werden können oder welche Einstellungen was bewirken.

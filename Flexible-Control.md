@@ -3,10 +3,10 @@ Aktuell gibt es nur eine kompakte Version die sich auf das wesentliche beschrän
 
 # Flexible Control comp
 ### Dies ist das kompakte Widget.
-![Flexible Control comp](https://github.com/gerbuchner/ioBroker.vis-owl/blob/main/widgets/vis-owl/img/vis-owl.png)
+![Flexible Control comp](https://github.com/gerbuchner/ioBroker.vis-owl/blob/main/widgets/vis-owl/img/vis-owlfcc.png)
 # Flexible Control full
 ### In Entwicklung
-
+![Plug / Light Table](https://github.com/gerbuchner/ioBroker.vis-owl/blob/main/widgets/vis-owl/img/vis-owlpltable.png)
 # Anpassungen mit CSS
 Um eine ordentliche Kaskadierung der CSS Klassen / Eigenschaften zu erreichen, muss für das Widget unter "General" eine "CSS Class" gesetzt werden. Ich nenne diese "myclass". Dadurch können auch mehrere Designs, z.B. Hell & dunkel definiert und mittels der Klasse einfach umgestellt werden.
 

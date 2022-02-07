@@ -1,3 +1,6 @@
+# Versionen
+Aktuell gibt es nur eine kompakte Version die sich auf das wesentliche beschränkt und möglichst klein sein soll. Ich überlege eine weitere Version zur Verfügung zu stellen, die dann etwas größer wird und mehr Informationen bzw. Möglichkeiten bietet. 
+
 # Anpassungen mit CSS
 Um eine ordentliche Kaskadierung der CSS Klassen / Eigenschaften zu erreichen, muss für das Widget unter "General" eine "CSS Class" gesetzt werden. Ich nenne diese "myclass". Dadurch können auch mehrere Designs, z.B. Hell & dunkel definiert und mittels der Klasse einfach umgestellt werden.
 

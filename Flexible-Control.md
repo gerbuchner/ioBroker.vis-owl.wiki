@@ -17,7 +17,7 @@ Für den Header stehen folgende CSS Klassen zur Verfügung:
 
 Beispiel:
 
-``` javascript
+``` css
 /* Header */
 .myclass.vis-owl-flexcontrol-comp-header {
     background-color: #63c968; 
@@ -49,7 +49,7 @@ Für den Hauptbereich stehen folgende CSS Klassen zur Verfügung:
 
 Beispiel:
 
-``` javascript
+``` css
 /* Hauptbereich */
 .myclass.vis-owl-flexcontrol-comp-main {
     background-color: #333333; 

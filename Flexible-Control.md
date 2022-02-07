@@ -4,7 +4,7 @@ Aktuell gibt es nur eine kompakte Version die sich auf das wesentliche beschrän
 # Flexible Control comp
 ### Dies ist das kompakte Widget.
 ![Flexible Control comp](https://github.com/gerbuchner/ioBroker.vis-owl/blob/main/widgets/vis-owl/img/vis-owlfcc.png)
-# Flexible Control full
+# Flexible Control extended
 ### In Entwicklung
 
 # Anpassungen mit CSS

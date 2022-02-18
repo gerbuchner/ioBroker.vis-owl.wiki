@@ -3,17 +3,35 @@ Aktuell gibt es nur eine kompakte Version die sich auf das wesentliche beschrän
 
 # Flexible Control comp
 ### Dies ist das kompakte Widget.
-![Flexible Control comp](https://github.com/gerbuchner/ioBroker.vis-owl/blob/main/widgets/vis-owl/img/vis-owlfcc.png)
+Der Nutzung sind so gut wie keine Grenzen gesetzt. Klimaanlagen, Heizungen, Luftreiniger, Medienplayer usw. Mit der richtigen Idee ist vieles vorstellbar. Über CSS sehr flexibel im Design änderbar und somit jeder View anzupassen.
+
+![Flexible Control comp](https://user-images.githubusercontent.com/36327853/154659063-f7edcc92-f74c-4367-892f-901e71def68b.png)
+
+Für die Auswahl des "Betriebsmodus" wird automatisch ein Popup erzeugt wenn es mehr wie 1 Modus gibt.
+
+![chrome_TA4U5wZIrv](https://user-images.githubusercontent.com/36327853/154666548-f4d7a881-6d25-4956-a3e4-692ddc080c2c.png)
+
+![chrome_9Tt26O1I3d](https://user-images.githubusercontent.com/36327853/154666615-109d9fac-4223-4cb7-8dd7-979b15d4a9a2.png)
+
 # Flexible Control extended
-### In Entwicklung
+### In Planung
 
 # Anpassungen mit CSS
 Um eine ordentliche Kaskadierung der CSS Klassen / Eigenschaften zu erreichen, muss für das Widget unter "General" eine "CSS Class" gesetzt werden. Ich nenne diese "myclass". Dadurch können auch mehrere Designs, z.B. Hell & dunkel definiert und mittels der Klasse einfach umgestellt werden.
 
-Für den Header stehen folgende CSS Klassen zur Verfügung:
+Folgende CSS Klassen zur Verfügung:
+* vis-owl-flexcontrol-comp-container
 * vis-owl-flexcontrol-comp-header
+* vis-owl-flexcontrol-comp-header-text-b
 * vis-owl-flexcontrol-comp-header-text
 * vis-owl-flexcontrol-comp-header-ist
+* vis-owl-flexcontrol-comp-main
+* vis-owl-flexcontrol-comp-main-soll
+* vis-owl-flexcontrol-comp-info
+* vis-owl-flexcontrol-comp-info-value
+* vis-owl-flexcontrol-comp-popup-hintergrund
+* vis-owl-flexcontrol-comp-popup-desc
+* vis-owl-flexcontrol-comp-popup-activ
 
 Beispiel:
 
@@ -42,39 +60,3 @@ Beispiel:
 }
 ```
 
-Für den Hauptbereich stehen folgende CSS Klassen zur Verfügung:
-* vis-owl-flexcontrol-comp-main
-* vis-owl-flexcontrol-comp-main-soll
-* vis-owl-flexcontrol-comp-btnStep
-
-Beispiel:
-
-``` css
-/* Hauptbereich */
-.myclass.vis-owl-flexcontrol-comp-main {
-    background-color: #333333; 
-    border: 1px solid rgb(136, 136, 136); 
-    color:#ffffff;
-}
-
-/* Hauptbereich Soll-Wert */
-.myclass.vis-owl-flexcontrol-comp-main-soll {
-    color:#ffffff;
-    font-size: medium;
-    height: 16px;
-    text-align: right;
-}
-
-/* Hauptbereich Buttons Plus / Minus */
-.myclass.vis-owl-flexcontrol-comp-btnStep {
-    background: #222222;
-    border-style: solid;
-    border-width: 1px;
-    border-color: #626d6f;
-    border-radius: 0px;
-    color: #ffffff;
-    font-size: medium;
-    line-height: 20px;
-    text-align: center;
-}
-```

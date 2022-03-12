@@ -1,0 +1,133 @@
+# Beschreibung
+Das Parcel Control bietet eine einfache Möglichkeit die Daten des [parcel adapter for ioBroker](https://github.com/TA2k/ioBroker.parcel) in der VIS einfach anzeigen zu können. In einer tabellarischen Auflistung werden die Ausstehenden und optional auch bereits gelieferte Sendungen angezeigt.
+
+# Anpassungen mit CSS
+Um eine ordentliche Kaskadierung der CSS Klassen / Eigenschaften zu erreichen, muss für das Widget unter "Project" eine "CSS Class" gesetzt werden. Ich nenne diese "myclass". Dadurch können auch mehrere Designs, z.B. Hell & dunkel definiert und mittels der Klasse einfach umgestellt werden. 
+
+Folgende CSS Klassen stehen zur Verfügung:
+* vis-owl-parcel-headline
+* vis-owl-parcel-headline-text
+* vis-owl-parcel-widget
+* vis-owl-parcel-container
+* vis-owl-parcel
+* vis-owl-parcel-source
+* vis-owl-parcel-id
+* vis-owl-parcel-name
+* vis-owl-parcel-status
+* vis-owl-parcel-id-inDelievery
+* vis-owl-parcel-name-inDelievery
+* vis-owl-parcel-status-inDelievery
+* vis-owl-parcel-sepline
+
+Beispiel:
+``` css
+.vis-owl-parcel-headline{
+    background-color: #3c3d3d; 
+    z-index: 10;
+    height: 28px;
+    width: 300px;
+    top: 8px;
+    text-align: left;
+}
+
+.vis-owl-parcel-headline-text{
+    color: #ffffff;
+    padding-left: 10px;
+    padding-top: 3px;
+    font-size: 20px;
+}
+
+.vis-owl-parcel-widget{
+    background-color: #222222; 
+    z-index: 10;
+    padding-left: 10px;
+}
+
+.vis-owl-parcel-container{
+    background-color: #222222; 
+    z-index: 10;
+    overflow: auto;
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    display: flex;
+    top: 42px;
+}
+
+.vis-owl-parcel{
+    background-color: #adadad; 
+    z-index: 13;
+    width: 95%;
+    align-self: center;
+    height: 55px;
+}
+
+.vis-owl-parcel-source{
+    z-index: 14;
+    max-width: 80px;
+    max-height: 40px;
+    top: 5px;
+    left: 5px;
+}
+
+.vis-owl-parcel-id{
+    color:#292929;
+    z-index: 14;
+    width: 200px;
+    height: 20px;
+    top: 5px;
+    left: 110px;
+}
+
+.vis-owl-parcel-name{
+    color:#292929;
+    z-index: 14;
+    width: 460px;
+    height: 20px;
+    top: 5px;
+    left: 315px;
+}
+
+.vis-owl-parcel-status{
+    color:#292929;
+    z-index: 14;
+    width: 660px;
+    height: 20px;
+    top: 30px;
+    left: 110px;
+}
+
+.vis-owl-parcel-id-inDelievery{
+    color:#195721;
+    z-index: 14;
+    width: 200px;
+    height: 20px;
+    top: 5px;
+    left: 110px;
+}
+
+.vis-owl-parcel-name-inDelievery{
+    color:#195721;
+    z-index: 14;
+    width: 460px;
+    height: 20px;
+    top: 5px;
+    left: 315px;
+}
+
+.vis-owl-parcel-status-inDelievery{
+    color:#195721;
+    z-index: 14;
+    width: 660px;
+    height: 20px;
+    top: 30px;
+    left: 110px;
+}
+
+.vis-owl-parcel-sepline{
+    z-index: 14;
+    width: 740px;
+    width: 95%;
+    align-self: center;
+}
+```

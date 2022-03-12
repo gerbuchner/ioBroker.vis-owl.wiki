@@ -9,6 +9,6 @@ Noch bin ich ziemlich neu im Thema der Widget-Erstellung aber es funktioniert sc
 * Flexible Control compact
 * Parcel Control
 
-# In Entwicklung
+# In Planung
 * Flexible Control extended
 * Plug / Light Table

@@ -7,6 +7,7 @@ Noch bin ich ziemlich neu im Thema der Widget-Erstellung aber es funktioniert sc
 
 # Aktuelle Widgets
 * Flexible Control compact
+* Parcel Control
 
 # In Entwicklung
 * Flexible Control extended

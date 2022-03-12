@@ -17,7 +17,7 @@ Für die Auswahl des "Betriebsmodus" wird automatisch ein Popup erzeugt wenn es 
 ### In Planung
 
 # Anpassungen mit CSS
-Um eine ordentliche Kaskadierung der CSS Klassen / Eigenschaften zu erreichen, muss für das Widget unter "General" eine "CSS Class" gesetzt werden. Ich nenne diese "myclass". Dadurch können auch mehrere Designs, z.B. Hell & dunkel definiert und mittels der Klasse einfach umgestellt werden.
+Um eine ordentliche Kaskadierung der CSS Klassen / Eigenschaften zu erreichen, muss für das Widget unter "Project" eine "CSS Class" gesetzt werden. Ich nenne diese "myclass". Dadurch können auch mehrere Designs, z.B. Hell & dunkel definiert und mittels der Klasse einfach umgestellt werden.
 
 Folgende CSS Klassen zur Verfügung:
 * vis-owl-flexcontrol-comp-container

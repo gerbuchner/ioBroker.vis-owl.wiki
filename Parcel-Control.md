@@ -14,9 +14,9 @@ Folgende CSS Klassen stehen zur Verfügung:
 * vis-owl-parcel-id
 * vis-owl-parcel-name
 * vis-owl-parcel-status
-* vis-owl-parcel-id-inDelievery
-* vis-owl-parcel-name-inDelievery
-* vis-owl-parcel-status-inDelievery
+* vis-owl-parcel-id-inDelivery
+* vis-owl-parcel-name-inDelivery
+* vis-owl-parcel-status-inDelivery
 * vis-owl-parcel-sepline
 
 Beispiel:
@@ -97,7 +97,7 @@ Beispiel:
     left: 110px;
 }
 
-.vis-owl-parcel-id-inDelievery{
+.vis-owl-parcel-id-inDelivery{
     color:#195721;
     z-index: 14;
     width: 200px;
@@ -106,7 +106,7 @@ Beispiel:
     left: 110px;
 }
 
-.vis-owl-parcel-name-inDelievery{
+.vis-owl-parcel-name-inDelivery{
     color:#195721;
     z-index: 14;
     width: 460px;
@@ -115,7 +115,7 @@ Beispiel:
     left: 315px;
 }
 
-.vis-owl-parcel-status-inDelievery{
+.vis-owl-parcel-status-inDelivery{
     color:#195721;
     z-index: 14;
     width: 660px;

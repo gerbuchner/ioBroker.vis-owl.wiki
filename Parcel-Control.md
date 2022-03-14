@@ -18,6 +18,8 @@ Folgende CSS Klassen stehen zur Verfügung:
 * vis-owl-parcel-name-inDelivery
 * vis-owl-parcel-status-inDelivery
 * vis-owl-parcel-sepline
+* vis-owl-parcel-noparcel
+* vis-owl-parcel-noparcel-text
 
 Beispiel:
 ``` css
@@ -129,5 +131,20 @@ Beispiel:
     width: 740px;
     width: 95%;
     align-self: center;
+}
+
+.vis-owl-parcel-noparcel{
+    z-index: 14;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* Centering y-axis */
+    align-items :center; /* Centering x-axis */
+}
+
+.vis-owl-parcel-noparcel-text{
+    z-index: 14;
+    color: #ffffff;
 }
 ```

@@ -148,3 +148,8 @@ Beispiel:
     color: #ffffff;
 }
 ```
+
+# Schema des CSS Aufbaus
+
+![Folie1](https://user-images.githubusercontent.com/36327853/159154056-fdd15bba-3da5-4075-b4dc-b3c5d5935d91.PNG)
+

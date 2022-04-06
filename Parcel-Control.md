@@ -14,9 +14,14 @@ Folgende CSS Klassen stehen zur Verfügung:
 * vis-owl-parcel-id
 * vis-owl-parcel-name
 * vis-owl-parcel-status
+* vis-owl-parcel-inDelivery
 * vis-owl-parcel-id-inDelivery
 * vis-owl-parcel-name-inDelivery
 * vis-owl-parcel-status-inDelivery
+* vis-owl-parcel-DeliveryToday
+* vis-owl-parcel-id-DeliveryToday
+* vis-owl-parcel-name-DeliveryToday
+* vis-owl-parcel-status-DeliveryToday
 * vis-owl-parcel-sepline
 * vis-owl-parcel-noparcel
 * vis-owl-parcel-noparcel-text
